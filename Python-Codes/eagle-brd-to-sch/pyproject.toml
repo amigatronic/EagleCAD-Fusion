@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eagle-brd-to-sch"
+dynamic = ["version"]
+description = "Rebuild an EAGLE schematic (.sch) from a board (.brd)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["eagle", "pcb", "schematic", "brd", "sch", "eda"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
+]
+
+[project.urls]
+Homepage = "https://github.com/amigatronic/eagle-brd-to-sch"
+Issues = "https://github.com/amigatronic/eagle-brd-to-sch/issues"
+Changelog = "https://github.com/amigatronic/eagle-brd-to-sch/blob/main/CHANGELOG.md"
+
+[project.scripts]
+eagle-brd-to-sch = "eagle_brd_to_sch:main"
+
+[project.gui-scripts]
+eagle-brd-to-sch-gui = "eagle_brd_to_sch:run_gui"
+
+[tool.setuptools]
+py-modules = ["eagle_brd_to_sch"]
+
+[tool.setuptools.dynamic]
+version = { attr = "eagle_brd_to_sch.__version__" }

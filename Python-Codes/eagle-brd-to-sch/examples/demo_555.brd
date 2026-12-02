@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.6.2">
+  <drawing>
+    <settings>
+      <setting alwaysvectorfont="no"/>
+      <setting verticaltext="up"/>
+    </settings>
+    <grid distance="1" unitdist="mm" unit="mm" style="lines" multiple="1" display="no" altdistance="0.1" altunitdist="mm" altunit="mm"/>
+    <layers>
+      <layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+      <layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+      <layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+      <layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+      <layer number="20" name="Dimension" color="15" fill="1" visible="yes" active="yes"/>
+      <layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="28" name="bValues" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+    </layers>
+    <board>
+      <plain>
+        <wire x1="0" y1="0" x2="40" y2="0" width="0.1" layer="20"/>
+        <wire x1="40" y1="0" x2="40" y2="28" width="0.1" layer="20"/>
+        <wire x1="40" y1="28" x2="0" y2="28" width="0.1" layer="20"/>
+        <wire x1="0" y1="28" x2="0" y2="0" width="0.1" layer="20"/>
+      </plain>
+      <libraries>
+        <library name="demo">
+          <description>Minimal demo library</description>
+          <packages>
+            <package name="DIP8">
+              <description>Dual in-line package, 8 pins</description>
+              <pad name="1" x="-3.81" y="3.81" drill="0.8"/>
+              <pad name="2" x="-3.81" y="1.27" drill="0.8"/>
+              <pad name="3" x="-3.81" y="-1.27" drill="0.8"/>
+              <pad name="4" x="-3.81" y="-3.81" drill="0.8"/>
+              <pad name="5" x="3.81" y="-3.81" drill="0.8"/>
+              <pad name="6" x="3.81" y="-1.27" drill="0.8"/>
+              <pad name="7" x="3.81" y="1.27" drill="0.8"/>
+              <pad name="8" x="3.81" y="3.81" drill="0.8"/>
+              <wire x1="-5.0" y1="-5.0" x2="5.0" y2="-5.0" width="0.127" layer="21"/>
+              <wire x1="5.0" y1="-5.0" x2="5.0" y2="5.0" width="0.127" layer="21"/>
+              <wire x1="5.0" y1="5.0" x2="-5.0" y2="5.0" width="0.127" layer="21"/>
+              <wire x1="-5.0" y1="5.0" x2="-5.0" y2="-5.0" width="0.127" layer="21"/>
+            </package>
+            <package name="R0805">
+              <smd name="1" x="-1.0" y="0" dx="1.2" dy="1.4" layer="1"/>
+              <smd name="2" x="1.0" y="0" dx="1.2" dy="1.4" layer="1"/>
+              <wire x1="-1.6" y1="-0.9" x2="1.6" y2="-0.9" width="0.127" layer="21"/>
+              <wire x1="1.6" y1="-0.9" x2="1.6" y2="0.9" width="0.127" layer="21"/>
+              <wire x1="1.6" y1="0.9" x2="-1.6" y2="0.9" width="0.127" layer="21"/>
+              <wire x1="-1.6" y1="0.9" x2="-1.6" y2="-0.9" width="0.127" layer="21"/>
+            </package>
+            <package name="C0805">
+              <smd name="1" x="-1.0" y="0" dx="1.2" dy="1.4" layer="1"/>
+              <smd name="2" x="1.0" y="0" dx="1.2" dy="1.4" layer="1"/>
+              <wire x1="-1.6" y1="-0.9" x2="1.6" y2="-0.9" width="0.127" layer="21"/>
+              <wire x1="1.6" y1="-0.9" x2="1.6" y2="0.9" width="0.127" layer="21"/>
+              <wire x1="1.6" y1="0.9" x2="-1.6" y2="0.9" width="0.127" layer="21"/>
+              <wire x1="-1.6" y1="0.9" x2="-1.6" y2="-0.9" width="0.127" layer="21"/>
+            </package>
+            <package name="LED0805">
+              <smd name="1" x="-1.0" y="0" dx="1.2" dy="1.4" layer="1"/>
+              <smd name="2" x="1.0" y="0" dx="1.2" dy="1.4" layer="1"/>
+              <wire x1="-1.6" y1="-0.9" x2="1.6" y2="-0.9" width="0.127" layer="21"/>
+              <wire x1="1.6" y1="-0.9" x2="1.6" y2="0.9" width="0.127" layer="21"/>
+              <wire x1="1.6" y1="0.9" x2="-1.6" y2="0.9" width="0.127" layer="21"/>
+              <wire x1="-1.6" y1="0.9" x2="-1.6" y2="-0.9" width="0.127" layer="21"/>
+            </package>
+            <package name="PINHD-1X2">
+              <pad name="1" x="-1.27" y="0" drill="1.0"/>
+              <pad name="2" x="1.27" y="0" drill="1.0"/>
+              <wire x1="-2.54" y1="-1.27" x2="2.54" y2="-1.27" width="0.127" layer="21"/>
+              <wire x1="2.54" y1="-1.27" x2="2.54" y2="1.27" width="0.127" layer="21"/>
+              <wire x1="2.54" y1="1.27" x2="-2.54" y2="1.27" width="0.127" layer="21"/>
+              <wire x1="-2.54" y1="1.27" x2="-2.54" y2="-1.27" width="0.127" layer="21"/>
+            </package>
+          </packages>
+        </library>
+      </libraries>
+      <attributes/>
+      <variantdefs/>
+      <classes>
+        <class number="0" name="default" width="0.254" drill="0"/>
+        <class number="1" name="power" width="0.508" drill="0"/>
+      </classes>
+      <elements>
+        <element name="IC1" library="demo" package="DIP8" value="NE555" x="20" y="14"/>
+        <element name="R1" library="demo" package="R0805" value="10k" x="12" y="22"/>
+        <element name="R2" library="demo" package="R0805" value="47k" x="12" y="18"/>
+        <element name="C1" library="demo" package="C0805" value="10u" x="28" y="22"/>
+        <element name="C2" library="demo" package="C0805" value="10n" x="28" y="6"/>
+        <element name="R3" library="demo" package="R0805" value="470" x="30" y="14"/>
+        <element name="D1" library="demo" package="LED0805" value="LED" x="36" y="14"/>
+        <element name="J1" library="demo" package="PINHD-1X2" value="PWR" x="4" y="14"/>
+      </elements>
+      <signals>
+        <signal name="GND">
+          <contactref element="IC1" pad="1"/>
+          <contactref element="C1" pad="2"/>
+          <contactref element="C2" pad="2"/>
+          <contactref element="D1" pad="1"/>
+          <contactref element="J1" pad="2"/>
+        </signal>
+        <signal name="VCC">
+          <contactref element="IC1" pad="8"/>
+          <contactref element="IC1" pad="4"/>
+          <contactref element="R1" pad="1"/>
+          <contactref element="J1" pad="1"/>
+        </signal>
+        <signal name="DISCH">
+          <contactref element="IC1" pad="7"/>
+          <contactref element="R1" pad="2"/>
+          <contactref element="R2" pad="1"/>
+        </signal>
+        <signal name="TRIG">
+          <contactref element="IC1" pad="2"/>
+          <contactref element="IC1" pad="6"/>
+          <contactref element="R2" pad="2"/>
+          <contactref element="C1" pad="1"/>
+        </signal>
+        <signal name="CTRL">
+          <contactref element="IC1" pad="5"/>
+          <contactref element="C2" pad="1"/>
+        </signal>
+        <signal name="OUT">
+          <contactref element="IC1" pad="3"/>
+          <contactref element="R3" pad="1"/>
+        </signal>
+        <signal name="LED_A">
+          <contactref element="R3" pad="2"/>
+          <contactref element="D1" pad="2"/>
+        </signal>
+      </signals>
+    </board>
+  </drawing>
+</eagle>
